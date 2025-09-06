@@ -1,0 +1,39 @@
+# ONNX models
+*.onnx
+sentence_model.onnx
+
+# Model configuration
+model_config.json
+
+# Repositories directory
+repos/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Tokenizer files (usually large)
+tokenizer/
+tokenizer.old/
